@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Create Paste</h2>
+
+<form action="/api/pastes" method="post">
+    <textarea name="content" rows="10" cols="60"></textarea><br><br>
+
+    TTL (seconds):
+    <input type="number" name="ttl_seconds"><br><br>
+
+    Max Views:
+    <input type="number" name="max_views"><br><br>
+
+    <button type="submit">Create Paste</button>
+</form>
+
+</body>
+</html>
